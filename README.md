@@ -118,12 +118,4 @@ PLACED → PREPARING → DELIVERED
 
 
 
-# Future Enhancements
-
-- Payment Gateway Integration
-- Delivery Partner Module
-- JWT Authentication
-- Email Notifications
-- Live Order Tracking
-- Cloud Deployment
 
